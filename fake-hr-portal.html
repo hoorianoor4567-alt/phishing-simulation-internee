@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internee HR Portal — Sign In</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif;}
+  body{min-height:100vh;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#e8f7ee 0%,#d2f0dd 45%,#bfe9cf 100%);
+    position:relative;overflow:hidden;}
+  body::before,body::after{content:"";position:absolute;border-radius:50%;background:rgba(22,163,74,.08);}
+  body::before{width:440px;height:440px;top:-150px;right:-120px;}
+  body::after{width:340px;height:340px;bottom:-130px;left:-90px;}
+  .card{position:relative;z-index:2;width:400px;max-width:92vw;background:#fff;
+    border-radius:18px;padding:40px 38px 32px;box-shadow:0 22px 55px rgba(22,120,70,.28);
+    border-top:5px solid #16a34a;animation:rise .5s ease;}
+  @keyframes rise{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+  .logo{width:62px;height:62px;margin:0 auto 14px;border-radius:15px;
+    background:linear-gradient(135deg,#16a34a,#39c06b);display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 20px rgba(22,163,74,.35);}
+  .logo svg{width:32px;height:32px;fill:#fff;}
+  h1{text-align:center;color:#14532d;font-size:22px;font-weight:700;}
+  .sub{text-align:center;color:#6b8577;font-size:14px;margin:6px 0 22px;}
+  .banner{background:#eafaf0;border:1px solid #b6e6c8;color:#166534;font-size:12.5px;
+    border-radius:10px;padding:10px 12px;margin-bottom:20px;display:flex;gap:8px;align-items:flex-start;}
+  .banner span{font-size:15px;}
+  label{display:block;font-size:13px;color:#2f4a3a;font-weight:600;margin:0 0 6px;}
+  .field{position:relative;margin-bottom:17px;}
+  .field input{width:100%;padding:13px 14px 13px 42px;font-size:14px;border:1.5px solid #cfe5d8;
+    border-radius:10px;outline:none;transition:.2s;background:#fafdfb;}
+  .field input:focus{border-color:#16a34a;background:#fff;box-shadow:0 0 0 3px rgba(22,163,74,.13);}
+  .field .ic{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;fill:#8fb3a0;}
+  .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:13px;}
+  .row label{display:flex;align-items:center;gap:6px;font-weight:500;color:#5f7a6b;margin:0;}
+  .row a{color:#16a34a;text-decoration:none;}
+  button{width:100%;padding:13px;border:none;border-radius:10px;cursor:pointer;
+    background:linear-gradient(135deg,#16a34a,#39c06b);color:#fff;font-size:15px;font-weight:600;
+    letter-spacing:.3px;transition:.2s;}
+  button:hover{filter:brightness(1.07);box-shadow:0 8px 20px rgba(22,163,74,.35);}
+  .secure{display:flex;align-items:center;justify-content:center;gap:5px;color:#16a34a;font-size:11.5px;margin-top:12px;}
+  .secure svg{width:12px;height:12px;fill:#16a34a;}
+  .foot{text-align:center;margin-top:10px;font-size:11.5px;color:#9ab3a5;line-height:1.6;}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <svg viewBox="0 0 24 24"><path d="M12 2L3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6l-9-4zm0 4.3a2.7 2.7 0 110 5.4 2.7 2.7 0 010-5.4zm0 12.2c-2 0-3.8-1-4.9-2.6.1-1.6 3.3-2.5 4.9-2.5s4.8.9 4.9 2.5A5.9 5.9 0 0112 18.5z"/></svg>
+    </div>
+    <h1>Internee HR Portal</h1>
+    <p class="sub">Sign in to access your employee dashboard</p>
+    <div class="banner"><span>📄</span><div>Your <b>updated payslip</b> is ready. Please sign in before <b>5:00 PM today</b> to confirm your payroll details.</div></div>
+    <form method="post" action="">
+      <label for="email">Work Email</label>
+      <div class="field">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        <input id="email" name="email" type="email" placeholder="name@internee.pk" required>
+      </div>
+      <label for="password">Password</label>
+      <div class="field">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M12 1a5 5 0 00-5 5v3H6a2 2 0 00-2 2v9a2 2 0 002 2h12a2 2 0 002-2v-9a2 2 0 00-2-2h-1V6a5 5 0 00-5-5zm-3 8V6a3 3 0 016 0v3H9z"/></svg>
+        <input id="password" name="password" type="password" placeholder="Enter your password" required>
+      </div>
+      <div class="row">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#">Forgot password?</a>
+      </div>
+      <button type="submit">Sign In</button>
+    </form>
+    <div class="secure"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V5l-9-4z"/></svg>Secure connection</div>
+    <div class="foot">© 2026 Internee.pk · HR &amp; Payroll System</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+id,status,ip,latitude,longitude,send_date,reported,modified_date,email,first_name,last_name,position
+ej6ENDj,Submitted Data,127.0.0.1,0,0,2026-12-01T02:19:03.4689312Z,false,2026-12-01T02:20:34.7444823Z,ali@test.com,Ali,khan,Developer
+yIvHHxF,Submitted Data,127.0.0.1,0,0,2026-12-01T02:19:03.8014628Z,false,2026-12-01T02:21:07.1123745Z,bilal@test.com,Bilal,riaz,intern
+VaNq7NH,Email Sent,,0,0,2026-12-01T02:19:04.2188101Z,false,2026-12-01T02:19:04.2188101Z,sarah@test.com,Sara,"Ahmed ",HR officer
